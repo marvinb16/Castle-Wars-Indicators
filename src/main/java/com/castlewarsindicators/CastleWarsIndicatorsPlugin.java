@@ -118,7 +118,7 @@ public class CastleWarsIndicatorsPlugin extends Plugin
 			{
 				String msg = "Castle War: Leave the room to go AFK";
 				//client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", msg, null);
-				notifier.notify(msg);
+				notifier.notify(config.notification(), msg);
 			}
 			//log.info("Castle Wars group {} loaded", g);
 		}
@@ -148,7 +148,7 @@ public class CastleWarsIndicatorsPlugin extends Plugin
 			{
 				String msg = "Castle War Minigame Completed!";
 				//client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", msg, null);
-				notifier.notify(msg);
+				notifier.notify(config.notification(), msg);
 			}
 			activeGroupId = null;
 			spawnWarningActive = false;
@@ -222,7 +222,7 @@ public class CastleWarsIndicatorsPlugin extends Plugin
 		{
 			String msg = "Castle Wars: A free spot is available!";
 			//client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", msg, null);
-			notifier.notify(msg);
+			notifier.notify(config.notification(), msg);
 			//log.info("Join popup detected (219,1)");
 		}
 
@@ -302,7 +302,7 @@ public class CastleWarsIndicatorsPlugin extends Plugin
 		{
 			String msg = "Castle Wars: Leave the respawn room!";
 			//client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", msg, null);
-			notifier.notify(msg);
+			notifier.notify(config.notification(), msg);
 		}
 
 		if (inSpawnWarning && config.enablePersistentNotify())
@@ -315,7 +315,7 @@ public class CastleWarsIndicatorsPlugin extends Plugin
 			{
 				String msg = "Castle Wars: Leave the respawn room!";
 				//client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", msg, null);
-				notifier.notify(msg);
+				notifier.notify(config.notification(), msg);
 				lastRepeatNotifyMs = now;
 			}
 		}
